@@ -1,0 +1,11 @@
+# This file configures the analyzer
+include: package:flutter_lints/flutter.yaml
+
+# Reemplaza la línea 10 con esto (o elimina el include si no existe el archivo)
+# Si prefieres, puedes comentar toda la sección:
+
+linter:
+  rules:
+    # Reglas personalizadas
+    prefer_const_constructors: true
+    use_key_in_widget_constructors: false

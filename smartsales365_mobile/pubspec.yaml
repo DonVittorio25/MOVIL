@@ -1,0 +1,104 @@
+name: smartsales365_mobile
+description: "Sistema de ventas SmartSales365 - Aplicación Móvil"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:  # ✅ AGREGAR ESTA LÍNEA
+    sdk: flutter
+  # ==========================================
+  # ESTADO - BLoC Pattern
+  # ==========================================
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.7
+  
+  # ==========================================
+  # NETWORKING - HTTP Client
+  # ==========================================
+  dio: ^5.7.0
+  retrofit: ^4.4.1
+  pretty_dio_logger: ^1.4.0
+  json_annotation: ^4.9.0
+  
+  # ==========================================
+  # ALMACENAMIENTO SEGURO - JWT Tokens
+  # ==========================================
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.3
+  
+  # ==========================================
+  # NAVEGACIÓN - Go Router
+  # ==========================================
+  go_router: ^14.6.2
+  
+  # ==========================================
+  # INYECCIÓN DE DEPENDENCIAS - GetIt
+  # ==========================================
+  get_it: ^8.0.3
+  injectable: ^2.5.0
+  
+  # ==========================================
+  # PAGOS - STRIPE
+  # ==========================================
+  flutter_stripe: ^11.2.0
+  
+  # ==========================================
+  # UI/UX - Componentes Visuales
+  # ==========================================
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  flutter_svg: ^2.0.14
+  lottie: ^3.2.1
+  google_fonts: ^6.2.1
+  
+  # ==========================================
+  # UTILIDADES
+  # ==========================================
+  intl: ^0.20.2
+  dartz: ^0.10.1
+  connectivity_plus: ^6.1.1
+  url_launcher: ^6.3.1
+  
+  # ==========================================
+  # REPORTES - PDF/Archivos
+  # ==========================================
+  path_provider: ^2.1.5
+  open_file: ^3.5.8
+  
+  # ==========================================
+  # ICONOS
+  # ==========================================
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^5.0.0
+  
+  # ==========================================
+  # GENERADORES DE CÓDIGO
+  # ==========================================
+  build_runner: ^2.4.13
+  injectable_generator: ^2.6.2
+  retrofit_generator: ^9.1.4
+  json_serializable: ^6.9.2
+  
+  # ==========================================
+  # TESTING
+  # ==========================================
+  mocktail: ^1.0.4
+  bloc_test: ^9.1.7
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
